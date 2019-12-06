@@ -7,3 +7,6 @@ A number of balls (30) are released at the top and find their way down the board
 The physics etc. are governed by a number of constants at the top of the program.
 ## Math
 The math is mainly centered around bouncing balls off the pegs. A separate support program is included that tests the reflection formula for a number of use cases.
+
+![](https://github.com/kenlarsen/galton/blob/master/images/GaltonSupport.png)
+
