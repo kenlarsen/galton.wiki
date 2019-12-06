@@ -10,6 +10,6 @@ The physics etc. are governed by a number of constants at the top of the program
 ## Math
 The math is mainly centered around bouncing balls off the pegs. A separate support program is included that tests the reflection formula for a number of use cases.
 
-![](https://github.com/kenlarsen/galton/blob/master/images/GaltonSupport.png)
+![](https://github.com/kenlarsen/galton/blob/master/images/GaltonSupport2.png)
 
 The diagram above from GaltonSupport.py show a ball moving from the red to the blue circle. It collides with the yellow peg, and the collision point is the green circle. The red/blue vector is now reflected around the yellow/green vector (purple vectors) to give us the final location of the ball (not shown). The velocity of the ball is set to the current velocity multiplied by a dampening factor (in this case 30%) giving the black vector.
